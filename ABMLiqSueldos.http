@@ -1,0 +1,6 @@
+@ABMLiqSueldos_HostAddress = http://localhost:5223
+
+GET {{ABMLiqSueldos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
